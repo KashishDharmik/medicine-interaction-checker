@@ -1,0 +1,5 @@
+Drug1,Drug2,Severity,Description
+Ibuprofen,Warfarin,High,Increased risk of bleeding
+Aspirin,Warfarin,High,High bleeding risk
+Paracetamol,Ibuprofen,Low,Generally safe together
+Metformin,Paracetamol,Low,No major interaction
